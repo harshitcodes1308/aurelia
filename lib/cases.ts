@@ -1,42 +1,26 @@
-export type CasePhoto = { src: string; alt: string; caption: "Before" | "After"; position: string };
-
-export type PatientCase = {
-  id: string;
-  title: string;
-  alt: string;
-  poster?: string;
-  pair?: readonly [CasePhoto, CasePhoto];
-};
-
-export const cases: PatientCase[] = [
+export const cases = [
   {
-    id: "case-01",
-    title: "Hair Transplant – Natural Look",
-    poster: "/images/hrg-case-study-01.png",
-    alt: "Patient before and after a hair transplant",
+    src: "/images/patient-stories/aurelia-5967.jpg",
+    title: "Hairline from the front",
+    alt: "Front view of a patient's hairline in the clinic",
+    position: "center 34%",
   },
   {
-    id: "case-02",
-    title: "Hair Transplant – Procedure Day",
-    poster: "/images/hrg-case-study-02.png",
-    alt: "Patient before and right after a hair transplant",
+    src: "/images/patient-stories/hairline-planning.jpg",
+    title: "Hairline planning",
+    alt: "A clinician marks the proposed hairline on a patient's forehead",
+    position: "center 36%",
   },
   {
-    id: "case-03",
-    title: "Female Hairline Transplant",
-    alt: "Female patient before and after a hairline transplant",
-    pair: [
-      { src: "/images/hrg-case-03-before.png", alt: "Female patient front view before hairline transplant", caption: "Before", position: "center 34%" },
-      { src: "/images/hrg-case-03-procedure-day.png", alt: "Female patient front view after hairline transplant", caption: "After", position: "center 32%" },
-    ],
+    src: "/images/patient-stories/aurelia-7466.jpg",
+    title: "Patient follow-up",
+    alt: "A patient interview beneath two photos showing his hairline",
+    position: "center 32%",
   },
   {
-    id: "case-04",
-    title: "Crown & Frontal Coverage",
-    alt: "Male patient before and after a hair transplant",
-    pair: [
-      { src: "/images/hrg-case-04-before.png", alt: "Male patient front view before hair transplant", caption: "Before", position: "center 31%" },
-      { src: "/images/hrg-case-04-procedure-day.png", alt: "Male patient top view after hair transplant", caption: "After", position: "center 26%" },
-    ],
+    src: "/images/patient-stories/aurelia-7452-care.jpg",
+    title: "Post-transplant care",
+    alt: "Front view of a patient seated at the clinic after a hair transplant",
+    position: "center 38%",
   },
-];
+] as const;

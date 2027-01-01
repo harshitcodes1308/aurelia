@@ -101,9 +101,8 @@ export function ClinicHomepage() {
                 </ul>
               </div>
               <div className="hero-results">
-                <h2>Hair Transplant Results</h2>
+                <h2>Hair Transplant Photos</h2>
                 <ResultSlider />
-                <h3>Before and After Hair Transplant</h3>
                 <a className="btn" href={whatsAppLink("Hello AHT Aurelia Clinic, I would like to send my photos for a hair analysis.")} target="_blank" rel="noopener noreferrer">
                   Send Your Photos for Hair Analysis! <ArrowRight aria-hidden="true" />
                 </a>
@@ -211,9 +210,8 @@ export function ClinicHomepage() {
               </div>
               <figure className="split-media">
                 <div className="split-image">
-                  <Image src="/images/hrg-case-study-01.png" alt="Male patient before and after hair transplant" fill sizes="(max-width: 900px) 92vw, 460px" />
+                  <Image src="/images/patient-stories/aurelia-5966.jpg" alt="A patient seated for an interview at Aurelia Clinic" style={{ objectPosition: "center 38%" }} fill sizes="(max-width: 900px) 92vw, 460px" />
                 </div>
-                <figcaption>Before and after a hair transplant.</figcaption>
               </figure>
             </div>
           </section>
@@ -251,7 +249,7 @@ export function ClinicHomepage() {
             <div className="container split about">
               <figure className="split-media">
                 <div className="split-image">
-                  <Image src="/images/hrg-case-study-02.png" alt="Patient before and after hair transplant procedure" fill sizes="(max-width: 900px) 92vw, 460px" />
+                  <Image src="/images/patient-stories/aurelia-7875.jpg" alt="Side view of a patient in a blue gown at Aurelia Clinic" style={{ objectPosition: "center 40%" }} fill sizes="(max-width: 900px) 92vw, 460px" />
                 </div>
                 <button className="btn" type="button" onClick={openBooking}>Know Your Exact Hair Transplant Cost <ArrowRight aria-hidden="true" /></button>
               </figure>
